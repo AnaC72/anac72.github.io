@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Gestión y publicación de contenidos - Etiquetado de documentos</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">Etiquetado de documentos</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Introducción al etiquetado de documentos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../etiquetados-para-creacion-de-contenidos-en-internet%20-%20copia/" class="nav-link">Lenguajes de marcado</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="./" class="nav-link active" aria-current="page">Gestión y publicación de contenidos</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../etiquetados-para-creacion-de-contenidos-en-internet%20-%20copia/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" class="nav-link disabled">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#gestion-y-publicacion-de-contenidos" class="nav-link">Gestión y publicación de contenidos</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#los-procesos-de-creacion-y-publicacion-de-contenidos" class="nav-link">Los procesos de creación y publicación de contenidos</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#los-cms-y-las-pilas-jamstack" class="nav-link">Los CMS y las pilas JAMstack</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#herramientas-editores" class="nav-link">Herramientas: editores</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#herramientas-generadores-de-sitios-web" class="nav-link">Herramientas: generadores de sitios web</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="gestion-y-publicacion-de-contenidos">Gestión y publicación de contenidos</h1>
+<p>Procesos y herramientas para crear, editar y publicar contenidos</p>
+<h2 id="los-procesos-de-creacion-y-publicacion-de-contenidos">Los procesos de creación y publicación de contenidos</h2>
+<p>El desarrollo del web ha traido consigo la popularización de los procesos de creación de contenidos. La facilidad para crear páginas web gracias al marcado en HTML, que se popularizó en la década de 1990, trajo consigo un desarrollo acelerado de tecnologías y de contenidos, creando un volumen de información libremente accesible como nunca antes. Sin embargo, la mera capacidad técnica de crear páginas en HTML pronto se reveló como insuficiente. <strong>La evolución de los procesos pronto hizo necesaria la formalización y estudio de los procedimientos, tanto organizativos como técnicos e informacionales, que soportaban la creación de contenidos</strong>. Ello llevó a la aparición y formalización de la <strong>gestión de contenidos</strong>, entendiendo como tal “<em>el resultado final de un proceso de creación y distribución de información, que se concreta en la organización de recursos de información, su acceso y el acceso, la presentación de diferentes procedencia y naturaleza, respaldados desde una política editorial</em>.”</p>
+<p>Se trata de un proceso complejo de <strong>colección, gestión y publicación de contenido informativo en el entorno digital</strong>, que atiende a tres procesos principales:</p>
+<ol>
+<li><strong>Colección</strong>: la creación o adquisición de contenidos, de diferentes tipos y orígenes.</li>
+<li><strong>Gestión</strong>: la creación, gestión y mantenimiento de repositorios (depósitos de datos y documentos).</li>
+<li><strong>Publicación</strong>: la extracción de componentes del repositorio y la aplicación de un conjunto de reglas para la creación de publicaciones.</li>
+</ol>
+<p>Aunque en la década de 1990 las herramientas informáticas solían preceder a las formulaciones teóricas y a la mejora y afinamiento de métodos y técnicas, la gestión de contenidos se convirtió, de manera empírica, en una disciplina cuyo objetivo era el <strong>diseño y publicación de contenidos ajustados a las necesidades informacionales de una organización o de un conjunto específico de usuarios</strong>. En la misma se conjugaban métodos y técnicas de gestión de proyectos, análisis de usuarios, arquitectura de la información, definición de políticas editoriales y productos de información... hasta dar forma a una <strong>estrategia de contenidos</strong>. La estrategia se plasma en la puesta en marcha de un prodcuto de información, que debe dar respuesta a unas necesidades, y cuyos alcance y costes deben situarse dentro de un contexto bien dimensionado.</p>
+<p>[<img alt="gicd-esquema1.png" src="gicd-esquema1.png" />Fig. 7. Técnicas y herramientas de la gestión de contenidos (<a href="https://www.um.es/web/comunicacion/grado-en-gestion-de-informacion-y-contenidos-digitales">fuente original</a>)</p>
+<p>El desarrollo clásico de un producto de información responde a un conjunto de fases, muy similares a las fases clásicas de desarrollo de proyectos:</p>
+<ol>
+<li>Definición de <strong>objetivos</strong> del proyecto.</li>
+<li>Estudio de <strong>necesidades de información</strong> y de la <strong>comunidad de usuarios</strong>.</li>
+<li>Definición de <strong>objetivos del producto de información.</strong></li>
+<li>Definición de la <strong>política editorial.</strong></li>
+<li>Selección de <strong>componentes</strong> del producto.</li>
+<li>Implementación de los <strong>flujos de trabajo.</strong></li>
+<li><strong>Publicación</strong>.</li>
+<li><strong>Seguimiento, evaluación y mejora</strong>.</li>
+</ol>
+<h2 id="los-cms-y-las-pilas-jamstack">Los CMS y las pilas JAMstack</h2>
+<p>Durante la segunda mitad de la década de 1990, en plena expansión de internet y sus servicios, los <strong>sistemas de gestión de contenidos (<em>Content Management Systems</em>, CMS)</strong> se convirtieron en la herramienta clave para el desarrollo y la implementación de productos de información digital en la red. Hubo que esperar a los inicios de la década siguiente para que los CMS se popularizaran a todos los niveles, gracias a la publicación de gran número de herramientas, muchas de ellas bajo licencias de software libre.</p>
+<p>La base se identifica con el acrónimo <strong>LAMP</strong>, que corresponde a la combinación de Linux, Apache, MySQL y PHP ó Perl. Sobre un servidor de espacio dedicado o compartido, la combinación del software para servidor web Apache, del sistema de gestión de bases de datos MySQL (o María DB), y de intérpretes de lenguajes PHP y Perl, permite instalar y operar casi cualquier tipo de servicio o de producto de información digital. Los <strong>sistemas de gestión de contenidos</strong> instalados sobre estas bases han respondido a una <strong>arquitectura casi estandarizada</strong>, en la cual pueden identificarse tres subsistemas principales, correspondientes a los bloques de procesos de gestión y administración, de colección y de publicación. El aumento de prestaciones de los CMS ha hecho más complicada su gestión. Si bien en sus primeros momentos se pretendía simplificar y democratizar los procesos de publicación en internet, el aumento de la complejidad de los sistemas, la proliferación de plataformas y canales de publicación, y el aumento de fuentes de información externas de las que es necesario integrar información ha limitado las posibilidades de los CMS que se podrían considerar "tradicionales". La falta de flexibilidad ha sido señalada como uno de los problemas de esta generación de CMS.</p>
+<p>También resulta evidente que <strong>existen situaciones en las cuales determinados productos de información no requieren de las prestaciones que ofrecen los sistemas de gestión de contenidos</strong>. La codificación de documentos mediante HTML puede ser suficiente en contextos en los que no sea necesaria una actualización continua de contenido. Sin embargo, si se atiende al principio citado previamente de "crear una vez, publicar en muchos lugares", HTML no es esquema de codificación que se preste a un proceso de edición ágil.</p>
+<p>[<img alt="cms_jamstack.jpg" src="cms-jamstack.jpg" /></p>
+<p>Fig. 8. Comparación de estructuras entre CMS tradicional y JAMstack (<a href="https://www.storyblok.com/mp/jamstack-for-marketers">fuente original</a>).</p>
+<p><strong>La necesidad de generar documentos web de forma rápida y sencilla ha llevado a la aparición de herramientas generadoras de páginas web estáticas.</strong> Por este motivo están adquiriendo una creciente importancia las denominadas JAMstack. <strong>Las <a href="https://jamstack.org/">JAMstack</a> son la combinación de código escrito en JavaScript, diferentes API o microservicios reutilizables, y documentos cuyo contenido se ha etiquetado con lenguajes de marcado ligero</strong> ([véase apartado 2.3]. Derivados principalmente del campo de la elaboración de documentación de software, se basan en la utilización de <strong>lenguajes de etiquetado ligero</strong>, como MarkDown o reStructuredText, que luego son <strong>procesados por generadores de documentación</strong> como Sphinx o MkDocs. El resultado se envía a un espacio de hosting, en el cual se publica el contenido generado. La <strong>velocidad de respuesta</strong> de los servidores al enviar páginas HTML estáticas es mucho mayor que al interactuar con un CMS. La <strong>gestión de las modificaciones</strong> en estructura y contenido del conjunto de documentos, en un entorno local de producción, también es <strong>más ágil y sencilla</strong>, ya que es el generador el que se encarga de actualizar y regenerar la estructura de acuerdo a los cambios introducidos. Si a esto se acompaña el control de versiones y un cliente de sincronización con repositorios, se dispone de un entorno completo para la elaboración de documentos para internet.</p>
+<h2 id="herramientas-editores">Herramientas: editores</h2>
+<p>El etiquetado de documentos para internet puede llevarse a cabo con cualquier editor de texto plano, sin mayores complicaciones. Sin embargo, la pauta de trabajo recomendable, y recomendada, es utilizar para ello alguno de los múltiples editores especialmente diseñados a tal fin, que cuentan con funcionalidades para ayudar al marcado, como el destacado de color para etiquetas u otros elementos, o la previsualización del resultado final. Al alcance del usuario se encuentran disponibles editores para Markdown, para XML, para HTML... o editores multiformato, pensados para poder atender las necesidades de diferentes marcados y codificaciones con una misma herramienta.</p>
+<ul>
+<li><a href="https://vscodium.com/"><strong>VSCodium</strong></a>: es un editor rmuy recomendable, que está preparado para dar soporte a diferentes lenguajes de programación y de marcado. Sus funcionalidades pueden ampliarse a través de extensiones, y está preparado para trabajar con ficheros en XMl, HTML, Markdown y YAML, pudiendo incorporar JSON y ReStructuredText . Es mutiplataforma.</li>
+<li><a href="https://kate-editor.org/es/"><strong>Kate:</strong></a> es un editor también preparado para dar soporte a más de 300 lenguajes, incluyendo XML, HTML, Markdown, ReStructuredText, JSON y YAML. También puede incorporar extensions para ampliar prestaciones. Al igual que VSCodium, tienen instaladores para GNU/Linux, OSX y Windows.</li>
+<li><a href="https://tibleiz.net/code-browser/"><strong>Code Browser</strong></a>: otro editor para lenguajes de programación, incorpora soporte para XML y HTML. Disponible para GNU/Linux y Windows.</li>
+<li><a href="https://xml-copy-editor.sourceforge.io/"><strong>XML Copy Editor</strong></a>: editor especializado para XML y sus derivados. Tiene versiones para GNU/Linux, OS X y Windows.</li>
+<li><a href="https://notepad-plus-plus.org/"><strong>Notepad++</strong></a>: es un editor para sólo para máquinas con Windows, con soporte para HTML, XML, YAML y JSON.</li>
+<li><a href="http://bluegriffon.org/"><strong>BlueGriffon</strong></a>: editor para ficheros con marcado en HTML. Da soporte a HTMl y a XHTML. Ofrece versiones para GNU/LInux (Debian), OS X y Windows. La versión de softwre libre ofrece funcionalidades limitadas para CSS.</li>
+</ul>
+<h2 id="herramientas-generadores-de-sitios-web">Herramientas: generadores de sitios web</h2>
+<p><strong>El complemento de los lenguajes de marcado ligero son los generadores de documentación</strong>. Estas herramientas toman como material de trabajo los ficheros etiquetados en Markdown o en ReStructuredText (<a href="https://libros.catedu.es/books/etiquetados-para-creacion-de-contenidos-en-internet/page/23-markdown">véase apartado 2.3</a>), leen la configuración, aplican una hoja de estilos, y <strong>generan los documentos resultantes normalmente en HTML</strong>. En los últimos años han parecido un buen número de generadores de documentación, la mayoría bajo licencias de software libre, algunos de los cuales se han popularizado rápidamente. Esto ha permitido que los usuarios puedan dejar de lado los blogs soportados por Wordpress, por ejemplo, y optar por webs de páginas estáticas generadas de esta forma, lo que supone un ahorro considerable de espacio y de velocidad de respuesta, además de simplificación de gestión de datos, al no necesitar un sistema de gestión de bases de datos instalado en el espacio web del que disponen.</p>
+<ul>
+<li><a href="https://jekyllrb.com/"><strong>Jekyll</strong></a>: es un generador que toma como material de trabajo fichero etiquetados en Markdown. Se utiliza bastante para generar estructuras de contenido similares a los blogs. Necesita instalar el lenguaje de programación <em>Ruby</em> en el ordenador del usuario. Se puede instalar en GNU/Linux, OS X y Windows.</li>
+<li><a href="https://gohugo.io/"><strong>Hugo</strong></a>: otro popular generador, que partiendo de ficheros marcados con Markdown, es capaz de generar estructuras de páginas web estáticas. Está programado en <em>Go.</em> Ofrece instaladores para varios sistemas operativos.</li>
+<li><a href="https://www.sphinx-doc.org/en/master/"><strong>Sphinx</strong></a>: un generador específico para trabajar con <em>ReStructuredText</em>, ya que se usa para la documentación de aplicación en <em>Python</em>. Ofrece prestaciones avanzadas de organización de páginas e información. Requiere instalar <em>Python</em> y <em>Docutils</em>. También es capaz de generar documentos en PDF y en EPUB.</li>
+<li><a href="https://www.mkdocs.org/"><strong>MkDocs</strong></a>: es une generador rápido y sencillo de utlizar, que toma como material de partida ficheros en Markdown. La configuración se escribe en un fichero en YAML. Ofrece un buen número de estilos de presentación visual entre los que elegir. Incluye un servidor web local en el que visualizar, en tiempo real, los cambios que se vayan haciendo sobre los ficheros fuente. Requiere instalar Python en la máquina del usuario.</li>
+</ul>
+<p>Es importante destacar que <strong>las JAMstack desarrollan todo su potencial cuando los documentos marcado están despositados en repositorios de código</strong>, ya que se mantiene un control de versiones, lo que significa que se automatiza el histórico de cambios, y es posible recuperar y cambiar a versiones anteriores en cualquier momento. Además, al estar separada la capa de presentación, en plantillas y hojas de estilo, los cambios de ésta, o del contenido que muestra, no afectan una a la otra, ni tampoco a las funcionalidades que se hayan integrado con JavaScript. Finalmente, hay que recordar que el código JavaScript se ejecuta en el navegador del usuario, lo que resulta más rápido, seguro y eficiente.</p>
+<p>El <strong>flujo de trabajo</strong> ideal es simple:</p>
+<ol>
+<li>Los ficheros con el contenido etiquetado y el código se almacenan en un repositorio, con funcionalidades de edición y modificación de los mismos. Esto quiere decir que las fuentes se encontrarán en un repositorio Git, como <em>GitHub</em> o <em>Gitlab</em>.</li>
+<li>Cuando se produce un cambio en los ficheros, se lanza un proceso de construcción del sitio, que da como resultado un conjunto de páginas web etiquetadas en HTML, y que integran contenido, datos, capa de presentación... trabajo que desarrollan los generadores de sitios (como Jekyll, Hugo, etc.).</li>
+<li>El resultado se publica automáticamente en una CDN (<em>Content Delivery Network</em>), asegurando un rápido despliegue y la disponibilidad física de las páginas, eliminando los tiempos de espera típicos de un CMS sobre base de datos tradicional.</li>
+</ol></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

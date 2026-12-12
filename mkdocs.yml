@@ -1,0 +1,12 @@
+site_name: Etiquetado de documentos
+theme:
+  name: material
+  features:
+    -navigation.tabs
+    -toc.integrate
+  palette: 
+    primary: purple
+  logo: img/logo.png
+
+
+
